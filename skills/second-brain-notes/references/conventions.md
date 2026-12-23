@@ -10,7 +10,6 @@
 | `04-daily/` | daily notes (`YYYY-MM-DD.md`) | `daily` |
 | `05-projects/` | active projects (repo, goals, log, TODOs) | `project` |
 | `templates/` | Zettel, MOC, Source, Daily | n/a |
-| `skills/` | agent skills (this one); not notes | n/a |
 | root | `Home.md`, `How This Vault Works.md`, `Review Queue.base` | `moc`/`meta` |
 | root | `README.md`: GitHub landing page (no frontmatter, Markdown links only, exempt from orphan checks) | n/a |
 

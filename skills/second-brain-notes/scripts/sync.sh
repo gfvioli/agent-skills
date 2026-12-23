@@ -10,8 +10,7 @@
 # False positive? Add `gitleaks:allow` at the end of the line, or its fingerprint to .gitleaksignore.
 set -euo pipefail
 
-SCRIPT_DIR="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")" && pwd)"
-VAULT="${OBSIDIAN_VAULT_PATH:-$(cd "$SCRIPT_DIR/../../.." && pwd)}"
+VAULT="${OBSIDIAN_VAULT_PATH:-$HOME/obsidian_vault}"
 cd "$VAULT"
 
 mode="sync"

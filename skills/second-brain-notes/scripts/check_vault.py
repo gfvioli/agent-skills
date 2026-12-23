@@ -39,8 +39,7 @@ def default_vault() -> Path:
     env = os.environ.get("OBSIDIAN_VAULT_PATH")
     if env:
         return Path(env).expanduser()
-    # scripts/ -> second-brain-notes/ -> skills/ -> vault (resolve follows the pi symlink)
-    return Path(__file__).resolve().parents[3]
+    return Path.home() / "obsidian_vault"
 
 
 def notes(vault: Path):

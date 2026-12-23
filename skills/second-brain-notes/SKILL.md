@@ -9,6 +9,8 @@ description: Create, extend, verify, search and maintain Gian's Obsidian second-
 
 The vault lives at `$OBSIDIAN_VAULT_PATH` (default `~/obsidian_vault`). Read `How This Vault Works.md` in the vault root first: it's the human-facing guide. This skill is the agent-facing version.
 
+This skill is maintained in the `agent-skills` repo (`~/code/mine/agent-skills/skills/second-brain-notes`), not in the vault: edit it there, then `/reload`. Its scripts work on the vault at `$OBSIDIAN_VAULT_PATH`, wherever they're run from.
+
 ## Why this vault exists (shapes every rule)
 Gian has an eidetic memory: **his own notes act as memory triggers**, and writing them is how he pays enough attention to remember. The vault also tracks how his understanding of a topic grows, and it's a **knowledge base agents retrieve from**. Consequences:
 - Notes in **his words are precious**. Never rewrite `budding`/`evergreen` notes in your words: append clearly marked sections (`## Agent additions (YYYY-MM-DD)`) or propose edits in chat.

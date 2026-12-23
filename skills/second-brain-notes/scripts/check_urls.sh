@@ -4,8 +4,7 @@
 # Output: one line per non-OK URL + a list of redirects (store the final URL in notes).
 set -uo pipefail
 
-SCRIPT_DIR="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")" && pwd)"
-VAULT="${OBSIDIAN_VAULT_PATH:-$(cd "$SCRIPT_DIR/../../.." && pwd)}"
+VAULT="${OBSIDIAN_VAULT_PATH:-$HOME/obsidian_vault}"
 UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
